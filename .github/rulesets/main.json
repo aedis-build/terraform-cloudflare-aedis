@@ -46,7 +46,7 @@
             "context": "sast / SAST (Semgrep)"
           },
           {
-            "context": "Terraform"
+            "context": "terraform / Terraform"
           }
         ]
       }
